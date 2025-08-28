@@ -1,0 +1,11 @@
+```python
+import random
+
+def generate_random_numbers():
+    random_numbers = []
+    for i in range(random.randint(10, 20)):
+        random_numbers.append(random.randint(1, 100))
+    return random_numbers
+
+print(generate_random_numbers())
+```
